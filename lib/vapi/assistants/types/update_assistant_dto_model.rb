@@ -23,8 +23,10 @@ module Vapi
         member -> { Vapi::Types::OpenAiModel }, key: "OPENAI"
         member -> { Vapi::Types::OpenRouterModel }, key: "OPENROUTER"
         member -> { Vapi::Types::PerplexityAiModel }, key: "PERPLEXITY_AI"
+        member -> { Vapi::Types::PhonicModel }, key: "PHONIC"
         member -> { Vapi::Types::TogetherAiModel }, key: "TOGETHER_AI"
         member -> { Vapi::Types::XaiModel }, key: "XAI"
+        member -> { Vapi::Types::VapiModel }, key: "VAPI"
       end
     end
   end
