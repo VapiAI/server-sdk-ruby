@@ -1,0 +1,16 @@
+# DO NOT EDIT MANUALLY - Managed by Fern Replay
+version: "1.0"
+generations:
+  - commit_sha: caafff76234c021adc32f2c1a74e286394bc8b77
+    tree_hash: 231edd13c9f4cb05cc6c24a0533392798b053746
+    timestamp: 2026-12-05T02:34:41.114Z
+    cli_version: unknown
+    generator_versions: {}
+  - commit_sha: ab8099a8c4e5e0fc64d773677af72a960c81bc19
+    tree_hash: c85f91bf9b96a9aece86fba0ae218274bcee9ce6
+    timestamp: 2026-12-05T02:34:41.522Z
+    cli_version: unknown
+    generator_versions:
+      fernapi/fern-ruby-sdk: 1.1.13
+current_generation: ab8099a8c4e5e0fc64d773677af72a960c81bc19
+patches: []

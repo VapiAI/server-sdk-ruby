@@ -29,6 +29,7 @@ module Vapi
       member -> { Vapi::Types::ClientMessageSessionDeleted }
       member -> { Vapi::Types::ClientMessageCallDeleted }
       member -> { Vapi::Types::ClientMessageCallDeleteFailed }
+      member -> { Vapi::Types::ClientMessageGuardrailEvent }
     end
   end
 end
