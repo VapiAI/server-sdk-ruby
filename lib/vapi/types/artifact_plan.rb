@@ -2,11 +2,14 @@
 
 module Vapi
   module Types
+    # Controls artifacts generated and stored for calls, including recordings, packet captures, logs, transcripts,
+    # structured outputs, scorecards, and custom storage paths.
     class ArtifactPlan < Internal::Types::Model
       field :recording_enabled, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "recordingEnabled"
       field :recording_format, -> { Vapi::Types::ArtifactPlanRecordingFormat }, optional: true, nullable: false, api_name: "recordingFormat"
       field :recording_use_custom_storage_enabled, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "recordingUseCustomStorageEnabled"
       field :video_recording_enabled, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "videoRecordingEnabled"
+      field :video_recording_resolution, -> { Vapi::Types::ArtifactPlanVideoRecordingResolution }, optional: true, nullable: false, api_name: "videoRecordingResolution"
       field :full_message_history_enabled, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "fullMessageHistoryEnabled"
       field :pcap_enabled, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "pcapEnabled"
       field :pcap_s_3_path_prefix, -> { String }, optional: true, nullable: false, api_name: "pcapS3PathPrefix"
