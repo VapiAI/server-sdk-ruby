@@ -25,6 +25,7 @@ module Vapi
         VOICE_INPUT = "voice-input"
         WORKFLOW_NODE_STARTED = "workflow.node.started"
         ASSISTANT_STARTED = "assistant.started"
+        GUARDRAIL_EVENT = "guardrail-event"
       end
     end
   end

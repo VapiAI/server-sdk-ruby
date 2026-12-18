@@ -2,8 +2,13 @@
 
 module Vapi
   module Types
+    # Fallback configuration for transcribing speech with AssemblyAI, including language, streaming model, endpointing,
+    # and vocabulary.
     class FallbackAssemblyAiTranscriber < Internal::Types::Model
       field :language, -> { Vapi::Types::FallbackAssemblyAiTranscriberLanguage }, optional: true, nullable: false
+      field :realtime_url, -> { String }, optional: true, nullable: false, api_name: "realtimeUrl"
+      field :word_boost, -> { Internal::Types::Array[String] }, optional: true, nullable: false, api_name: "wordBoost"
+      field :end_utterance_silence_threshold, -> { Integer }, optional: true, nullable: false, api_name: "endUtteranceSilenceThreshold"
       field :confidence_threshold, -> { Integer }, optional: true, nullable: false, api_name: "confidenceThreshold"
       field :format_turns, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "formatTurns"
       field :end_of_turn_confidence_threshold, -> { Integer }, optional: true, nullable: false, api_name: "endOfTurnConfidenceThreshold"
@@ -11,11 +16,13 @@ module Vapi
       field :word_finalization_max_wait_time, -> { Integer }, optional: true, nullable: false, api_name: "wordFinalizationMaxWaitTime"
       field :max_turn_silence, -> { Integer }, optional: true, nullable: false, api_name: "maxTurnSilence"
       field :vad_assisted_endpointing_enabled, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "vadAssistedEndpointingEnabled"
+      field :mode, -> { Vapi::Types::FallbackAssemblyAiTranscriberMode }, optional: true, nullable: false
+      field :prompt, -> { String }, optional: true, nullable: false
+      field :agent_context, -> { String }, optional: true, nullable: false, api_name: "agentContext"
+      field :agent_context_auto_update_enabled, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "agentContextAutoUpdateEnabled"
+      field :language_codes, -> { Internal::Types::Array[Vapi::Types::FallbackAssemblyAiTranscriberLanguageCodesItem] }, optional: true, nullable: false, api_name: "languageCodes"
       field :speech_model, -> { Vapi::Types::FallbackAssemblyAiTranscriberSpeechModel }, optional: true, nullable: false, api_name: "speechModel"
-      field :realtime_url, -> { String }, optional: true, nullable: false, api_name: "realtimeUrl"
-      field :word_boost, -> { Internal::Types::Array[String] }, optional: true, nullable: false, api_name: "wordBoost"
       field :keyterms_prompt, -> { Internal::Types::Array[String] }, optional: true, nullable: false, api_name: "keytermsPrompt"
-      field :end_utterance_silence_threshold, -> { Integer }, optional: true, nullable: false, api_name: "endUtteranceSilenceThreshold"
       field :disable_partial_transcripts, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "disablePartialTranscripts"
     end
   end

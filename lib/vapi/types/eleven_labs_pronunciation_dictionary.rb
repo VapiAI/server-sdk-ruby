@@ -5,7 +5,6 @@ module Vapi
     class ElevenLabsPronunciationDictionary < Internal::Types::Model
       field :pronunciation_dictionary_id, -> { String }, optional: false, nullable: false, api_name: "pronunciationDictionaryId"
       field :dictionary_name, -> { String }, optional: false, nullable: false, api_name: "dictionaryName"
-      field :created_by, -> { String }, optional: false, nullable: false, api_name: "createdBy"
       field :creation_time_unix, -> { Integer }, optional: false, nullable: false, api_name: "creationTimeUnix"
       field :version_id, -> { String }, optional: false, nullable: false, api_name: "versionId"
       field :version_rules_num, -> { Integer }, optional: false, nullable: false, api_name: "versionRulesNum"
