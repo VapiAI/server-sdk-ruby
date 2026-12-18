@@ -5,6 +5,12 @@ module Vapi
     module GoogleModelModel
       extend Vapi::Internal::Types::Enum
 
+      GEMINI_LIVE_1 = "gemini-live-1"
+      GEMINI_4_LIVE = "gemini-4-live"
+      GEMINI_LIVE_DUPLEX_1 = "gemini-live-duplex-1"
+      GEMINI_38_FLASH = "gemini-3.8-flash"
+      GEMINI_35_FLASH = "gemini-3.5-flash"
+      GEMINI_31_FLASH_LITE = "gemini-3.1-flash-lite"
       GEMINI_3_FLASH_PREVIEW = "gemini-3-flash-preview"
       GEMINI_25_PRO = "gemini-2.5-pro"
       GEMINI_25_FLASH = "gemini-2.5-flash"
