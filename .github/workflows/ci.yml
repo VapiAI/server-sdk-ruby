@@ -49,6 +49,9 @@ jobs:
     needs: [lint, test]
     if: github.event_name == 'push' && contains(github.ref, 'refs/tags/')
 
+    outputs:
+      package-version: ${{ steps.version.outputs.package-version }}
+
     permissions:
       id-token: write
       contents: write
@@ -71,5 +74,26 @@ jobs:
       - name: Build gem
         run: bundle exec rake build
 
+      - name: Record built gem version
+        id: version
+        run: |
+          set -euo pipefail
+          gems=(pkg/*.gem)
+          [[ ${#gems[@]} -eq 1 && -f "${gems[0]}" ]]
+          version=$(ruby -rrubygems/package -e 'puts Gem::Package.new(ARGV.fetch(0)).spec.version' "${gems[0]}")
+          echo "package-version=$version" >> "$GITHUB_OUTPUT"
+
       - name: Push gem to RubyGems
         run: gem push pkg/*.gem
+
+  announce-published-release:
+    needs: publish
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    permissions:
+      contents: read
+      statuses: write
+    uses: VapiAI/docs/.github/workflows/announce-published-release.yml@main
+    with:
+      package-version: ${{ needs.publish.outputs.package-version }}
+    secrets:
+      webhook: ${{ secrets.PRODUCTION_RELEASE_OBSERVABILITY_SLACK_WEBHOOK }}

@@ -3,3 +3,4 @@
 .github/workflows/sdk-release-pr-notification.yml
 README.md
 changelog.md
+.github/workflows/ci.yml
