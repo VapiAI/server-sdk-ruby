@@ -7,6 +7,7 @@ module Vapi
 
       VAPI = "vapi"
       ELEVEN_LABS = "11labs"
+      ASSEMBLY_AI = "assembly-ai"
       AZURE = "azure"
       CARTESIA = "cartesia"
       CUSTOM_VOICE = "custom-voice"
@@ -24,6 +25,8 @@ module Vapi
       MINIMAX = "minimax"
       WELLSAID = "wellsaid"
       ORPHEUS = "orpheus"
+      XAI = "xai"
+      MICROSOFT = "microsoft"
     end
   end
 end

@@ -5,6 +5,9 @@ module Vapi
     module JsonQueryOnCallTableWithNumberTypeColumnColumn
       extend Vapi::Internal::Types::Enum
 
+      AVERAGE_GPT_LIVE_HANDOFF_LATENCY = "averageGptLiveHandoffLatency"
+      AVERAGE_GPT_LIVE_REASONER_STEP_LATENCY = "averageGptLiveReasonerStepLatency"
+      AVERAGE_GPT_LIVE_TOOL_LATENCY = "averageGptLiveToolLatency"
       COST = "cost"
       DURATION = "duration"
       AVERAGE_MODEL_LATENCY = "averageModelLatency"

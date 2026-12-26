@@ -2,39 +2,12 @@
 
 module Vapi
   module Types
-    module FallbackVapiVoiceVoiceId
-      extend Vapi::Internal::Types::Enum
+    # The voice to use: a built-in Vapi voice name, or a cloned voice ID with version 2 or latest.
+    class FallbackVapiVoiceVoiceId < Internal::Types::Model
+      extend Vapi::Internal::Types::Union
 
-      CLARA = "Clara"
-      GODFREY = "Godfrey"
-      LAYLA = "Layla"
-      SID = "Sid"
-      GUSTAVO = "Gustavo"
-      ELLIOT = "Elliot"
-      KYLIE = "Kylie"
-      ROHAN = "Rohan"
-      LILY = "Lily"
-      SAVANNAH = "Savannah"
-      HANA = "Hana"
-      NEHA = "Neha"
-      COLE = "Cole"
-      HARRY = "Harry"
-      PAIGE = "Paige"
-      SPENCER = "Spencer"
-      NICO = "Nico"
-      KAI = "Kai"
-      EMMA = "Emma"
-      SAGAR = "Sagar"
-      NEIL = "Neil"
-      NAINA = "Naina"
-      LEAH = "Leah"
-      TARA = "Tara"
-      JESS = "Jess"
-      LEO = "Leo"
-      DAN = "Dan"
-      MIA = "Mia"
-      ZAC = "Zac"
-      ZOE = "Zoe"
+      member -> { Vapi::Types::FallbackVapiVoiceVoiceIdZero }
+      member -> { String }
     end
   end
 end

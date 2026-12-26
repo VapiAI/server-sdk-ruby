@@ -5,10 +5,10 @@ module Vapi
     module GeminiMultimodalLivePrebuiltVoiceConfigVoiceName
       extend Vapi::Internal::Types::Enum
 
-      PUCK = "Puck"
       CHARON = "Charon"
-      KORE = "Kore"
       FENRIR = "Fenrir"
+      PUCK = "Puck"
+      KORE = "Kore"
       AOEDE = "Aoede"
     end
   end
