@@ -15,6 +15,7 @@ module Vapi
       field :accent, -> { String }, optional: true, nullable: false
       field :preview_url, -> { String }, optional: true, nullable: false, api_name: "previewUrl"
       field :sort_order, -> { Integer }, optional: true, nullable: false, api_name: "sortOrder"
+      field :clone_backend, -> { Vapi::Types::VoiceLibraryCloneBackend }, optional: true, nullable: false, api_name: "cloneBackend"
       field :description, -> { String }, optional: true, nullable: false
       field :credential_id, -> { String }, optional: true, nullable: false, api_name: "credentialId"
       field :id, -> { String }, optional: false, nullable: false
@@ -23,6 +24,7 @@ module Vapi
       field :is_deleted, -> { Internal::Types::Boolean }, optional: false, nullable: false, api_name: "isDeleted"
       field :created_at, -> { String }, optional: false, nullable: false, api_name: "createdAt"
       field :updated_at, -> { String }, optional: false, nullable: false, api_name: "updatedAt"
+      field :is_cloned, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "isCloned"
     end
   end
 end
