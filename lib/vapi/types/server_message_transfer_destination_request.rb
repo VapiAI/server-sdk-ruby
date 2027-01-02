@@ -4,7 +4,9 @@ module Vapi
   module Types
     class ServerMessageTransferDestinationRequest < Internal::Types::Model
       field :phone_number, -> { Vapi::Types::ServerMessageTransferDestinationRequestPhoneNumber }, optional: true, nullable: false, api_name: "phoneNumber"
+      field :assistant_version, -> { String }, optional: true, nullable: false, api_name: "assistantVersion"
       field :type, -> { Vapi::Types::ServerMessageTransferDestinationRequestType }, optional: false, nullable: false
+      field :tool_call, -> { Vapi::Types::ToolCall }, optional: true, nullable: false, api_name: "toolCall"
       field :timestamp, -> { Integer }, optional: true, nullable: false
       field :artifact, -> { Vapi::Types::Artifact }, optional: true, nullable: false
       field :assistant, -> { Vapi::Types::CreateAssistantDto }, optional: true, nullable: false
