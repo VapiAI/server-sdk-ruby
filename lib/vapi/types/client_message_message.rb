@@ -14,9 +14,11 @@ module Vapi
       member -> { Vapi::Types::ClientMessageMetadata }
       member -> { Vapi::Types::ClientMessageModelOutput }
       member -> { Vapi::Types::ClientMessageSpeechUpdate }
+      member -> { Vapi::Types::ClientMessageStatusUpdate }
       member -> { Vapi::Types::ClientMessageTranscript }
       member -> { Vapi::Types::ClientMessageToolCalls }
       member -> { Vapi::Types::ClientMessageToolCallsResult }
+      member -> { Vapi::Types::ClientMessageToolCompleted }
       member -> { Vapi::Types::ClientMessageTransferUpdate }
       member -> { Vapi::Types::ClientMessageUserInterrupted }
       member -> { Vapi::Types::ClientMessageLanguageChangeDetected }
@@ -29,6 +31,7 @@ module Vapi
       member -> { Vapi::Types::ClientMessageSessionDeleted }
       member -> { Vapi::Types::ClientMessageCallDeleted }
       member -> { Vapi::Types::ClientMessageCallDeleteFailed }
+      member -> { Vapi::Types::ClientMessageGuardrailEvent }
     end
   end
 end
